@@ -1,0 +1,23 @@
+h1. Delphi (programming language)
+
+h2. Overview
+Type of language
+When/where/why it was written
+Primary use
+Notable features
+First appearance of some language feature
+High level summary
+
+h2. History
+Primary design features
+Goals
+Process
+Difference from predecessors
+Adoption/Current use
+
+fn1. http://wiki.lazarus.freepascal.org/Object_Pascal_History
+fn2. https://stackoverflow.com/questions/15699788/object-pascal-vs-delphi
+fn3. http://docwiki.embarcadero.com/RADStudio/XE3/en/Language_Overview
+fn4. http://edn.embarcadero.com/article/20396
+fn5. https://en.wikipedia.org/wiki/Delphi_(IDE)
+fn6. http://wiki.c2.com/?ObjectPascal
